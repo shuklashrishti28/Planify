@@ -5,7 +5,7 @@ Operating on an MVC architecture with a DAO design pattern, it features secure s
 Admins who manage system users, 
 Project Managers who create projects and allocate tasks,
 and Team Members who monitor deliverables and update workflow statuses in real time.
----
+------
 
 ## 🛠️ Tech Stack
 
